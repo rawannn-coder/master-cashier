@@ -1,0 +1,105 @@
+body{
+     background-color: #090909;
+     font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.main{
+    background-color:#171717 ;
+    text-align: center;
+    border-radius: 10px;
+    width:400px;
+    height:auto;
+    margin:450px auto;
+    padding:15px;
+}
+.main .img img{
+    border: 1px solid #E31E24;
+    background-color: #E31E24;
+    border-radius:50%;
+    width:200px;
+    height:auto;
+    padding:10px;
+}
+
+.main .box1 h2{
+    color:#FFFFFF;
+}
+.main .box1 span{
+    color:#E31E24;
+}
+.main .box1 h3{
+    color:#AAAAAA;
+}
+p{
+    color:#AAAAAA;
+    font-size: small;
+}
+#hr hr{
+    border:none;
+    height:2px;
+    background-color: #e40f0f;
+    margin:10px 150px 30px 150px;
+}
+.main #item1{
+    color:#FFFFFF;
+    text-decoration:none;
+    text-align: center;
+    display:block;
+    border: 1px solid red;
+    border-radius: 10px;
+    background-color: #242424;
+    width:85%;
+    padding:12px;
+    margin:12px auto;
+    font-weight: bolder;
+}
+.main #item1:hover{
+    background-color: #E31E24;
+}
+.main  #item2{
+    color:#FFFFFF;
+    text-decoration:none;
+    text-align: center;
+    display:block;
+    border: 1px solid red;
+    border-radius: 10px;
+    background-color: #242424;
+    width:85%;
+    padding:12px;
+    margin:12px auto;
+    font-weight: bolder;
+}
+.main #item2:hover{
+    background-color: #E31E24;
+}
+.main  #item3{
+   color:#FFFFFF;
+   font-weight: bolder;
+    text-decoration:none;
+    text-align: center;
+    display:block;
+    border: 1px solid red;
+    border-radius: 10px;
+    background-color: #242424;
+    width:85%;
+    padding:12px;
+    margin:12px auto;
+}
+.main #item3:hover{
+    background-color: #E31E24;
+}
+.main #item4{
+    color:#FFFFFF;
+   font-weight: bolder;
+    text-decoration:none;
+    text-align: center;
+    display:block;
+    border: 1px solid red;
+    border-radius: 10px;
+    background-color: #242424;
+    width:85%;
+    padding:12px;
+    margin:12px auto;
+}
+.main #item4:hover{
+    background-color: #E31E24;
+}
